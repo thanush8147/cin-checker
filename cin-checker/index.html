@@ -1,0 +1,21 @@
+<!doctype html>
+<html lang="en"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>CIN and LLPIN checker</title>
+<link rel="stylesheet" href="css/styles.css">
+</head><body><main>
+<h1>CIN and LLPIN checker</h1>
+<p>Paste one number per line to see what each one means. This checks the format only, not whether the entity is registered.</p>
+<label for="input">CINs and LLPINs</label>
+<textarea id="input" rows="7" spellcheck="false" placeholder="L17110MH1973PLC019786&#10;AAA-1234"></textarea>
+<div class="bar"><button id="check">Check numbers</button><button id="sample" class="plain">Try an example</button><button id="csv" class="plain" hidden>Download CSV</button></div>
+<p id="summary" role="status"></p>
+<div class="bar" id="filters" hidden>
+<select id="kind" aria-label="Filter results"><option value="all">All results</option><option value="valid">Valid</option><option value="invalid">Invalid</option><option value="Company">Companies</option><option value="LLP">LLPs</option><option value="Listed">Listed</option><option value="Unlisted">Unlisted</option></select>
+<input id="search" type="search" placeholder="Search number, state, year or type" aria-label="Search results">
+</div>
+<ul id="results"></ul>
+<button id="more" class="plain" hidden>Show more</button>
+</main>
+<script src="js/data.js"></script><script src="js/cin.js"></script><script src="js/app.js"></script>
+</body></html>
